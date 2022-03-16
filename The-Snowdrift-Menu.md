@@ -4,7 +4,7 @@ While you can press the H key and get explanations from there, this wiki page wi
 
 ### Small Screen Fix
 
-*```
+```
 In-game dialogue:
 
 What's up?
@@ -20,7 +20,7 @@ I won't move the Psych Engine version text in the main menu, nor will I move the
 You'll have to enable Downscroll in the Gameplay settings to move the health bar. So sorry!
 
 Anyway, I hope you'll find this option useful if you're playing on a smaller screen! Let me know if you have any other questions.
-```*
+```
 
 (No, Snowdrift didn't actually make it. I did. - devin)
 
@@ -34,7 +34,7 @@ This option disables the Character Select screen when selecting a song from the 
 
 ### Autoload chart autosave
 
-*```
+```
 In-game dialogue:
 
 What's up?
@@ -50,7 +50,7 @@ If you have this option enabled, though, I'll do some magic to get your autosave
 If you play a song before opening the Editors menu, this option will be ignored regardless and your last played song will be loaded in the editor. A similar thing also applies if you have no autosaved chart and you're opening the chart editor for the first time.
 
 Anyway, I hope this option may come in handy if you use the chart editor a lot! Let me know if you have any other questions.
-```*
+```
 
 (you're not doing any magic...)
 
