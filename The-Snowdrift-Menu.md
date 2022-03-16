@@ -59,3 +59,27 @@ This option allows you to automatically load the autosaved chart when you access
 1. You have an autosave
 2. You haven't played any songs in Freeplay mode
 3. You haven't played through any weeks in Story mode
+
+## Debug-only options
+
+### (Windows) Show PC Info in Main Menu
+
+*No in-game dialogue yet.*
+
+Toggles showing your OS, PC name, username, and memory in the Main Menu.
+
+To get this to work, follow these steps:
+1. Open a PowerShell window (it's gotta be PowerShell, CMD won't work!)
+2. Type `setx SYSMEMORY $(Get-WmiObject Win32_PhysicalMemory).Capacity` and press enter. Verify that it worked with `cmd /c echo %SYSMEMORY`.
+3. Press `WINDOWS` and `R` at the same time to bring up the run dialogue box. Type `sysdm.cpl` and press enter.
+4. After confirming the UAC prompt, click on the Advanced tab and then click on Environment Variables.
+5. Create a new User variable. Call it "NT_VERSION" and set it to the first *two* numbers in the version seen when you open a cmd window (10.0 for Windows 10). You can set it to one of the following, depending on your Windows version (or if you feel like messing with the game).
+```
+5.0 - Windows 2000 (How tf?)
+5.1 - Windows XP (Nice. But how?)
+6.0 - Windows Vista (Nice lmao)
+6.1 - Windows 7 (rip windows 7)
+6.2 - Windows 8
+6.3 - Windows 8.1
+10.0 - Windows 10/11 (Microsoft didn't change the NT version with Windows 11.)
+```
