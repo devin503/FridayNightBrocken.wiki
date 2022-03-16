@@ -6,10 +6,10 @@ This page contains any modifications I've made to default Lua functions. I'll at
 
 *This section contains modifications to general functions!*
 
-# Key Press Functions
+## Key Press Functions
 
 *This section contains modifications to key press functions!*
-## keyJustPressed(name:String)
+### keyJustPressed(name:String)
 
 Nothing much changed here. Modifications are italicised.
 
