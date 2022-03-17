@@ -1,4 +1,4 @@
-The FNBUINotificationBar class is an FlxSprite class meant to display a notification on screen. It just spans across the entire screen, so all you need to do is set the Y position.
+The FNBUINotificationBar class is an FlxSprite class meant to display a notification on screen. It just spans across the entire screen, so all you need to do is set the Y position. **A LUA THING IS COMING SOON!!**
 
 ## Setting up the Notification Bar
 
